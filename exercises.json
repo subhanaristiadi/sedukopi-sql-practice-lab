@@ -3,8 +3,10 @@
     "id": "FND-01",
     "topic": "SQL Fundamentals",
     "title": "Select outlet details",
+    "title_id": "Tampilkan detail outlet",
     "difficulty": "Beginner",
     "business_question": "Return outlet ID, name, city, and status for all outlets.",
+    "business_question_id": "Tampilkan ID outlet, nama, kota, dan status untuk seluruh outlet.",
     "required_tables": [
       "outlets"
     ],
@@ -27,8 +29,10 @@
     "id": "FND-02",
     "topic": "SQL Fundamentals",
     "title": "Filter outlets by province",
+    "title_id": "Filter outlet berdasarkan provinsi",
     "difficulty": "Beginner",
     "business_question": "Show outlets located in a province specified by the dataset; inspect distinct province values first and filter to one exact stored value.",
+    "business_question_id": "Tampilkan outlet yang berada di sebuah provinsi pada dataset; periksa dulu nilai province yang unik, lalu filter dengan satu nilai tersimpan yang persis sama.",
     "required_tables": [
       "outlets"
     ],
@@ -50,8 +54,10 @@
     "id": "FND-03",
     "topic": "SQL Fundamentals",
     "title": "Distinct order types",
+    "title_id": "Jenis order yang unik",
     "difficulty": "Beginner",
     "business_question": "List the distinct stored order types.",
+    "business_question_id": "Tampilkan daftar jenis order (order_type) yang tersimpan secara unik.",
     "required_tables": [
       "orders"
     ],
@@ -71,8 +77,10 @@
     "id": "FND-04",
     "topic": "SQL Fundamentals",
     "title": "Find orders above the average",
+    "title_id": "Pesanan di atas rata-rata",
     "difficulty": "Intermediate",
     "business_question": "Return orders whose total_amount is greater than the overall average order amount.",
+    "business_question_id": "Tampilkan pesanan yang total_amount-nya lebih besar daripada rata-rata total_amount seluruh pesanan.",
     "required_tables": [
       "orders"
     ],
@@ -94,8 +102,10 @@
     "id": "FND-05",
     "topic": "SQL Fundamentals",
     "title": "Check NULL order amounts",
+    "title_id": "Periksa total_amount yang NULL",
     "difficulty": "Beginner",
     "business_question": "Count NULL and non-NULL values in orders.total_amount.",
+    "business_question_id": "Hitung jumlah nilai NULL dan non-NULL pada kolom orders.total_amount.",
     "required_tables": [
       "orders"
     ],
@@ -116,8 +126,10 @@
     "id": "REV-01",
     "topic": "Outlet Revenue Ranking",
     "title": "Revenue by eligible outlet",
+    "title_id": "Pendapatan per outlet yang memenuhi syarat",
     "difficulty": "Beginner",
     "business_question": "Calculate recorded order revenue per outlet using orders.total_amount. Exclude status exactly equal to temporarily_closed; include eligible outlets with zero orders.",
+    "business_question_id": "Hitung pendapatan pesanan per outlet menggunakan orders.total_amount. Kecualikan status yang persis sama dengan temporarily_closed; tetap sertakan outlet yang memenuhi syarat meskipun belum memiliki pesanan.",
     "required_tables": [
       "orders",
       "outlets"
@@ -142,8 +154,10 @@
     "id": "REV-02",
     "topic": "Outlet Revenue Ranking",
     "title": "Top five outlets by revenue",
+    "title_id": "Lima outlet dengan pendapatan tertinggi",
     "difficulty": "Beginner",
     "business_question": "Return the five highest-revenue outlets among outlets not marked temporarily_closed.",
+    "business_question_id": "Tampilkan lima outlet dengan pendapatan tertinggi di antara outlet yang tidak berstatus temporarily_closed.",
     "required_tables": [
       "orders",
       "outlets"
@@ -167,8 +181,10 @@
     "id": "REV-03",
     "topic": "Outlet Revenue Ranking",
     "title": "Lowest-revenue eligible outlets",
+    "title_id": "Outlet berpendapatan terendah",
     "difficulty": "Beginner",
     "business_question": "Rank eligible outlets from lowest to highest revenue. Preserve eligible zero-order outlets.",
+    "business_question_id": "Urutkan outlet yang memenuhi syarat dari pendapatan terendah ke tertinggi. Pertahankan outlet tanpa pesanan agar tetap muncul.",
     "required_tables": [
       "orders",
       "outlets"
@@ -192,8 +208,10 @@
     "id": "REV-04",
     "topic": "Outlet Revenue Ranking",
     "title": "Revenue rank with window function",
+    "title_id": "Peringkat pendapatan dengan window function",
     "difficulty": "Intermediate",
     "business_question": "Rank eligible outlets by revenue using a window function. Include zero-order outlets.",
+    "business_question_id": "Beri peringkat outlet yang memenuhi syarat berdasarkan pendapatan menggunakan window function. Sertakan outlet yang belum memiliki pesanan.",
     "required_tables": [
       "orders",
       "outlets"
@@ -218,8 +236,10 @@
     "id": "REV-05",
     "topic": "Outlet Revenue Ranking",
     "title": "Compare eligible and temporarily closed outlets",
+    "title_id": "Bandingkan outlet memenuhi syarat dan temporarily_closed",
     "difficulty": "Intermediate",
     "business_question": "Summarize outlet counts by stored status, without assuming all non-closed statuses mean operating.",
+    "business_question_id": "Ringkas jumlah outlet menurut status yang tersimpan, tanpa mengasumsikan semua status selain temporarily_closed berarti sedang beroperasi.",
     "required_tables": [
       "outlets"
     ],
@@ -240,8 +260,10 @@
     "id": "MENU-01",
     "topic": "Menu Best Sellers",
     "title": "Total quantity sold by menu item",
+    "title_id": "Total kuantitas terjual per item menu",
     "difficulty": "Beginner",
     "business_question": "Calculate total sold quantity per menu item using order_details.quantity.",
+    "business_question_id": "Hitung total kuantitas terjual per item menu menggunakan order_details.quantity.",
     "required_tables": [
       "order_details",
       "menu_items"
@@ -265,8 +287,10 @@
     "id": "MENU-02",
     "topic": "Menu Best Sellers",
     "title": "Top-selling item in each category",
+    "title_id": "Item terlaris di setiap kategori",
     "difficulty": "Intermediate",
     "business_question": "Find the top-selling item or tied items within each category by quantity sold.",
+    "business_question_id": "Temukan item terlaris, termasuk item yang peringkatnya seri, di setiap kategori berdasarkan kuantitas terjual.",
     "required_tables": [
       "order_details",
       "menu_items"
@@ -289,8 +313,10 @@
     "id": "MENU-03",
     "topic": "Menu Best Sellers",
     "title": "Menu items with no recorded sales",
+    "title_id": "Item menu tanpa penjualan tercatat",
     "difficulty": "Beginner",
     "business_question": "List menu items that have no matching order-detail rows.",
+    "business_question_id": "Tampilkan item menu yang tidak memiliki baris order_details terkait.",
     "required_tables": [
       "menu_items",
       "order_details"
@@ -313,8 +339,10 @@
     "id": "MENU-04",
     "topic": "Menu Best Sellers",
     "title": "Sales by menu category",
+    "title_id": "Penjualan per kategori menu",
     "difficulty": "Beginner",
     "business_question": "Aggregate quantity sold and number of detail lines by category.",
+    "business_question_id": "Agregasikan kuantitas terjual dan jumlah baris detail untuk setiap kategori menu.",
     "required_tables": [
       "menu_items",
       "order_details"
@@ -337,8 +365,10 @@
     "id": "MENU-05",
     "topic": "Menu Best Sellers",
     "title": "Compare available and unavailable item counts",
+    "title_id": "Bandingkan jumlah item tersedia dan tidak tersedia",
     "difficulty": "Beginner",
     "business_question": "Count menu items by is_available value; do not assume current availability reflects historical availability.",
+    "business_question_id": "Hitung item menu berdasarkan nilai is_available; jangan mengasumsikan ketersediaan saat ini mencerminkan ketersediaan historis.",
     "required_tables": [
       "menu_items"
     ],
@@ -359,8 +389,10 @@
     "id": "PEAK-01",
     "topic": "Peak Hour",
     "title": "Order volume by hour",
+    "title_id": "Volume pesanan per jam",
     "difficulty": "Beginner",
     "business_question": "Count orders by hour using orders.order_time.",
+    "business_question_id": "Hitung jumlah pesanan per jam menggunakan orders.order_time.",
     "required_tables": [
       "orders"
     ],
@@ -381,8 +413,10 @@
     "id": "PEAK-02",
     "topic": "Peak Hour",
     "title": "Top three busiest hours",
+    "title_id": "Tiga jam paling sibuk",
     "difficulty": "Beginner",
     "business_question": "Return the three hours with the most orders.",
+    "business_question_id": "Tampilkan tiga jam dengan jumlah pesanan terbanyak.",
     "required_tables": [
       "orders"
     ],
@@ -403,8 +437,10 @@
     "id": "PEAK-03",
     "topic": "Peak Hour",
     "title": "Revenue by hour",
+    "title_id": "Pendapatan per jam",
     "difficulty": "Intermediate",
     "business_question": "Aggregate recorded order revenue by hour; interpret as revenue distribution, not necessarily customer traffic quality.",
+    "business_question_id": "Agregasikan pendapatan pesanan tercatat per jam; tafsirkan sebagai distribusi pendapatan, belum tentu mencerminkan kualitas traffic pelanggan.",
     "required_tables": [
       "orders"
     ],
@@ -425,8 +461,10 @@
     "id": "PEAK-04",
     "topic": "Peak Hour",
     "title": "Order count and average amount by hour",
+    "title_id": "Jumlah pesanan dan rata-rata nilai per jam",
     "difficulty": "Intermediate",
     "business_question": "Compare order volume and average order amount for each hour.",
+    "business_question_id": "Bandingkan volume pesanan dan rata-rata nilai pesanan pada setiap jam.",
     "required_tables": [
       "orders"
     ],
@@ -448,8 +486,10 @@
     "id": "TREND-01",
     "topic": "Monthly Revenue Trends",
     "title": "Monthly revenue",
+    "title_id": "Pendapatan bulanan",
     "difficulty": "Beginner",
     "business_question": "Aggregate recorded revenue by calendar month across the available data.",
+    "business_question_id": "Agregasikan pendapatan tercatat per bulan kalender pada seluruh data yang tersedia.",
     "required_tables": [
       "orders"
     ],
@@ -470,8 +510,10 @@
     "id": "TREND-02",
     "topic": "Monthly Revenue Trends",
     "title": "Monthly order volume",
+    "title_id": "Volume pesanan bulanan",
     "difficulty": "Beginner",
     "business_question": "Count orders by month and inspect whether months have differing volumes.",
+    "business_question_id": "Hitung jumlah pesanan per bulan dan periksa apakah volume setiap bulan berbeda.",
     "required_tables": [
       "orders"
     ],
@@ -492,8 +534,10 @@
     "id": "TREND-03",
     "topic": "Monthly Revenue Trends",
     "title": "Year-over-year monthly revenue comparison",
+    "title_id": "Perbandingan pendapatan bulanan antar tahun",
     "difficulty": "Advanced",
     "business_question": "Compare revenue for the same calendar month across years where data exists; do not assume full-year coverage.",
+    "business_question_id": "Bandingkan pendapatan pada bulan kalender yang sama antar tahun selama datanya tersedia; jangan mengasumsikan cakupan satu tahun penuh.",
     "required_tables": [
       "orders"
     ],
@@ -515,8 +559,10 @@
     "id": "TREND-04",
     "topic": "Monthly Revenue Trends",
     "title": "Month-over-month revenue change",
+    "title_id": "Perubahan pendapatan bulan ke bulan",
     "difficulty": "Intermediate",
     "business_question": "Calculate the absolute difference from the prior observed month.",
+    "business_question_id": "Hitung selisih absolut terhadap bulan sebelumnya yang teramati.",
     "required_tables": [
       "orders"
     ],
@@ -539,8 +585,10 @@
     "id": "PAY-01",
     "topic": "Payment Method Trends",
     "title": "Order count by payment method",
+    "title_id": "Jumlah pesanan per metode pembayaran",
     "difficulty": "Beginner",
     "business_question": "Count orders for each stored payment method.",
+    "business_question_id": "Hitung jumlah pesanan untuk setiap metode pembayaran yang tersimpan.",
     "required_tables": [
       "orders"
     ],
@@ -561,8 +609,10 @@
     "id": "PAY-02",
     "topic": "Payment Method Trends",
     "title": "Year and payment method order count",
+    "title_id": "Jumlah pesanan per tahun dan metode pembayaran",
     "difficulty": "Intermediate",
     "business_question": "Compare order counts by year and stored payment method.",
+    "business_question_id": "Bandingkan jumlah pesanan berdasarkan tahun dan metode pembayaran yang tersimpan.",
     "required_tables": [
       "orders"
     ],
@@ -584,8 +634,10 @@
     "id": "PAY-03",
     "topic": "Payment Method Trends",
     "title": "Revenue by payment method",
+    "title_id": "Pendapatan per metode pembayaran",
     "difficulty": "Beginner",
     "business_question": "Sum recorded order revenue by payment method.",
+    "business_question_id": "Jumlahkan pendapatan pesanan tercatat untuk setiap metode pembayaran.",
     "required_tables": [
       "orders"
     ],
@@ -606,8 +658,10 @@
     "id": "PAY-04",
     "topic": "Payment Method Trends",
     "title": "Payment method share within each year",
+    "title_id": "Porsi metode pembayaran di setiap tahun",
     "difficulty": "Advanced",
     "business_question": "Calculate each payment method's percentage of order count within its year.",
+    "business_question_id": "Hitung persentase jumlah pesanan setiap metode pembayaran terhadap jumlah pesanan pada tahun yang sama.",
     "required_tables": [
       "orders"
     ],
@@ -630,8 +684,10 @@
     "id": "AOV-01",
     "topic": "AOV by Order Type",
     "title": "AOV and order count by order type",
+    "title_id": "AOV dan jumlah pesanan per jenis order",
     "difficulty": "Intermediate",
     "business_question": "Calculate average order value as SUM(total_amount) divided by order count; show order count beside AOV.",
+    "business_question_id": "Hitung average order value sebagai SUM(total_amount) dibagi jumlah pesanan; tampilkan jumlah pesanan di samping AOV.",
     "required_tables": [
       "orders"
     ],
@@ -653,8 +709,10 @@
     "id": "AOV-02",
     "topic": "AOV by Order Type",
     "title": "Highest-AOV order type",
+    "title_id": "Jenis order dengan AOV tertinggi",
     "difficulty": "Intermediate",
     "business_question": "Return the order type or types with the highest average order amount.",
+    "business_question_id": "Tampilkan jenis order dengan rata-rata nilai pesanan tertinggi; bisa lebih dari satu jenis bila nilainya seri.",
     "required_tables": [
       "orders"
     ],
@@ -676,8 +734,10 @@
     "id": "AOV-03",
     "topic": "AOV by Order Type",
     "title": "Median order amount by order type",
+    "title_id": "Median nilai pesanan per jenis order",
     "difficulty": "Advanced",
     "business_question": "Compare median order amount by type using PostgreSQL percentile_cont.",
+    "business_question_id": "Bandingkan median nilai pesanan antar jenis order menggunakan percentile_cont di PostgreSQL.",
     "required_tables": [
       "orders"
     ],
@@ -698,8 +758,10 @@
     "id": "CONTR-01",
     "topic": "Menu Revenue Contribution",
     "title": "Menu revenue from order detail subtotals",
+    "title_id": "Pendapatan menu dari subtotal detail pesanan",
     "difficulty": "Intermediate",
     "business_question": "Calculate menu-level revenue using order_details.subtotal. Explicitly note this is a detail-level metric and may not equal orders.total_amount.",
+    "business_question_id": "Hitung pendapatan tingkat menu menggunakan order_details.subtotal. Nyatakan secara eksplisit bahwa ini metrik tingkat detail dan belum tentu sama dengan orders.total_amount.",
     "required_tables": [
       "order_details",
       "menu_items"
@@ -722,8 +784,10 @@
     "id": "CONTR-02",
     "topic": "Menu Revenue Contribution",
     "title": "Percentage contribution of menu revenue",
+    "title_id": "Persentase kontribusi pendapatan menu",
     "difficulty": "Intermediate",
     "business_question": "Calculate each item's share of total order-detail subtotal revenue using the same denominator throughout.",
+    "business_question_id": "Hitung porsi setiap item terhadap total pendapatan subtotal order_details dengan penyebut yang sama di seluruh perhitungan.",
     "required_tables": [
       "order_details",
       "menu_items"
@@ -747,8 +811,10 @@
     "id": "CONTR-03",
     "topic": "Menu Revenue Contribution",
     "title": "Cumulative menu revenue contribution",
+    "title_id": "Kontribusi kumulatif pendapatan menu",
     "difficulty": "Advanced",
     "business_question": "Rank menu items by detail revenue and calculate cumulative share of detail revenue.",
+    "business_question_id": "Beri peringkat item menu berdasarkan pendapatan detail, lalu hitung porsi kumulatif pendapatan detail tersebut.",
     "required_tables": [
       "order_details",
       "menu_items"
@@ -771,8 +837,10 @@
     "id": "CONTR-04",
     "topic": "Menu Revenue Contribution",
     "title": "Compare detail subtotal and extended unit price",
+    "title_id": "Bandingkan subtotal detail dan harga satuan dikali kuantitas",
     "difficulty": "Advanced",
     "business_question": "Compare aggregated detail subtotals with quantity multiplied by unit_price to inspect data consistency.",
+    "business_question_id": "Bandingkan subtotal detail yang sudah diagregasikan dengan hasil quantity dikali unit_price untuk memeriksa konsistensi data.",
     "required_tables": [
       "order_details"
     ],
@@ -795,8 +863,10 @@
     "id": "ENG-01",
     "topic": "Menu Engineering",
     "title": "Gross margin per menu item from menu price and cost",
+    "title_id": "Margin kotor per item menu dari harga dan biaya",
     "difficulty": "Intermediate",
     "business_question": "Calculate listed unit gross margin (price minus cost_price). This is not realized historical profit.",
+    "business_question_id": "Hitung margin kotor per unit berdasarkan harga daftar (price dikurangi cost_price). Angka ini bukan laba historis yang terealisasi.",
     "required_tables": [
       "menu_items"
     ],
@@ -820,8 +890,10 @@
     "id": "ENG-02",
     "topic": "Menu Engineering",
     "title": "Quantity sold and listed unit margin",
+    "title_id": "Kuantitas terjual dan margin per unit menurut harga daftar",
     "difficulty": "Advanced",
     "business_question": "Combine sales quantity and listed unit margin. Treat quantity times listed margin as an estimate, not verified realized profit.",
+    "business_question_id": "Gabungkan kuantitas terjual dengan margin per unit menurut harga daftar. Perlakukan hasil kuantitas dikali margin sebagai estimasi, bukan laba terealisasi yang sudah terverifikasi.",
     "required_tables": [
       "menu_items",
       "order_details"
@@ -846,8 +918,10 @@
     "id": "ENG-03",
     "topic": "Menu Engineering",
     "title": "Classify items by median sales quantity",
+    "title_id": "Klasifikasikan item berdasarkan median kuantitas terjual",
     "difficulty": "Advanced",
     "business_question": "Create an explicitly data-relative popularity classification using median quantity sold among items with sales. This is not a universal menu-engineering threshold.",
+    "business_question_id": "Buat klasifikasi popularitas yang secara eksplisit relatif terhadap data, yaitu memakai median kuantitas terjual di antara item yang memiliki penjualan. Ini bukan ambang menu engineering yang berlaku universal.",
     "required_tables": [
       "menu_items",
       "order_details"
@@ -871,8 +945,10 @@
     "id": "CROSS-01",
     "topic": "Cross-Sell",
     "title": "Count unique item pairs in the same order",
+    "title_id": "Hitung pasangan item unik dalam pesanan yang sama",
     "difficulty": "Advanced",
     "business_question": "Count unique unordered pairs of distinct menu items appearing in the same order. Each item pair should occur once per order even if quantity exceeds one.",
+    "business_question_id": "Hitung pasangan unik tanpa urutan dari item menu berbeda yang muncul dalam pesanan yang sama. Setiap pasangan item dihitung sekali per pesanan meskipun kuantitasnya lebih dari satu.",
     "required_tables": [
       "order_details",
       "menu_items"
@@ -895,8 +971,10 @@
     "id": "CROSS-02",
     "topic": "Cross-Sell",
     "title": "Show names for most common item pairs",
+    "title_id": "Tampilkan nama untuk pasangan item yang paling sering muncul",
     "difficulty": "Advanced",
     "business_question": "Return the ten most frequently co-purchased unique menu item pairs with readable item names.",
+    "business_question_id": "Tampilkan sepuluh pasangan item menu unik yang paling sering dibeli bersamaan, lengkap dengan nama item yang mudah dibaca.",
     "required_tables": [
       "order_details",
       "menu_items"
@@ -919,8 +997,10 @@
     "id": "EFF-01",
     "topic": "Outlet and Staff Efficiency",
     "title": "Staff count by outlet and status",
+    "title_id": "Jumlah staf per outlet dan status",
     "difficulty": "Intermediate",
     "business_question": "Count staff by outlet and stored staff status. Do not assume a status means active without inspecting values.",
+    "business_question_id": "Hitung jumlah staf per outlet dan per status staf yang tersimpan. Jangan mengasumsikan suatu status berarti aktif tanpa memeriksa nilai aktualnya.",
     "required_tables": [
       "staff",
       "outlets"
@@ -943,8 +1023,10 @@
     "id": "EFF-02",
     "topic": "Outlet and Staff Efficiency",
     "title": "Revenue per recorded staff member",
+    "title_id": "Pendapatan per staf tercatat",
     "difficulty": "Advanced",
     "business_question": "Calculate outlet revenue divided by the count of staff records at that outlet. This is a crude ratio, not a complete efficiency measure; staffing period/status needs interpretation.",
+    "business_question_id": "Hitung pendapatan outlet dibagi jumlah record staf di outlet tersebut. Ini rasio kasar, bukan ukuran efisiensi menyeluruh; periode dan status kepegawaian masih perlu ditafsirkan.",
     "required_tables": [
       "orders",
       "outlets",
@@ -969,8 +1051,10 @@
     "id": "EFF-03",
     "topic": "Outlet and Staff Efficiency",
     "title": "Order volume by outlet and staff role",
+    "title_id": "Volume pesanan per outlet dan peran staf",
     "difficulty": "Intermediate",
     "business_question": "Count orders attributed to staff by role and outlet. Interpret as recorded order attribution, not a productivity measure without scheduling data.",
+    "business_question_id": "Hitung pesanan yang diatribusikan ke staf berdasarkan peran dan outlet. Tafsirkan sebagai atribusi pesanan tercatat, bukan ukuran produktivitas tanpa data jadwal kerja.",
     "required_tables": [
       "orders",
       "staff",
@@ -994,8 +1078,10 @@
     "id": "DQ-01",
     "topic": "Data Quality",
     "title": "Check order total NULLs and negatives",
+    "title_id": "Periksa total_amount yang NULL dan negatif",
     "difficulty": "Intermediate",
     "business_question": "Summarize NULL, negative, zero, and positive total_amount records.",
+    "business_question_id": "Ringkas jumlah record total_amount yang bernilai NULL, negatif, nol, dan positif.",
     "required_tables": [
       "orders"
     ],
@@ -1018,8 +1104,10 @@
     "id": "DQ-02",
     "topic": "Data Quality",
     "title": "Check duplicate order-detail keys",
+    "title_id": "Periksa duplikasi kunci detail pesanan",
     "difficulty": "Intermediate",
     "business_question": "Find order_details detail_id values that appear more than once.",
+    "business_question_id": "Temukan nilai detail_id pada order_details yang muncul lebih dari sekali.",
     "required_tables": [
       "order_details"
     ],
@@ -1040,8 +1128,10 @@
     "id": "DQ-03",
     "topic": "Data Quality",
     "title": "Compare order and detail revenue totals",
+    "title_id": "Bandingkan total pendapatan pesanan dan detail",
     "difficulty": "Advanced",
     "business_question": "Compare the sum of orders.total_amount with sum of order_details.subtotal. This is a diagnostic only; do not assume the two definitions are interchangeable.",
+    "business_question_id": "Bandingkan jumlah orders.total_amount dengan jumlah order_details.subtotal. Ini hanya diagnostik; jangan mengasumsikan kedua definisi tersebut dapat dipertukarkan.",
     "required_tables": [
       "orders",
       "order_details"
@@ -1064,8 +1154,10 @@
     "id": "SAL-01",
     "topic": "Staff Salary Analysis",
     "title": "Monthly salary by staff role",
+    "title_id": "Gaji bulanan per peran staf",
     "difficulty": "Beginner",
     "business_question": "Compare the recorded monthly salary by staff role using the monthly_salary column present in staff.csv. Show staff count and average monthly salary per role.",
+    "business_question_id": "Bandingkan gaji bulanan tercatat per peran staf menggunakan kolom monthly_salary yang ada pada staff.csv. Tampilkan jumlah staf dan rata-rata gaji bulanan untuk setiap peran.",
     "required_tables": [
       "staff"
     ],
@@ -1088,8 +1180,10 @@
     "id": "SAL-02",
     "topic": "Staff Salary Analysis",
     "title": "Monthly salary distribution by outlet",
+    "title_id": "Distribusi gaji bulanan per outlet",
     "difficulty": "Intermediate",
     "business_question": "For each outlet, calculate the number of staff records and average recorded monthly salary. Preserve outlets without matching staff records.",
+    "business_question_id": "Untuk setiap outlet, hitung jumlah record staf dan rata-rata gaji bulanan tercatat. Pertahankan outlet yang tidak memiliki record staf.",
     "required_tables": [
       "staff",
       "outlets"

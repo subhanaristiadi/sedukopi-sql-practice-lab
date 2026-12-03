@@ -15,6 +15,8 @@ For the relationship between this web app and the broader Sedukopi SQL analytics
 
 - **47 SQL exercises** across 21 topics, from SQL fundamentals to more advanced analysis.
 - Business questions with required tables, analytical grain, expected output, and learning notes.
+- Exercise titles and business questions available in English and Bahasa Indonesia, switchable from the interface.
+- Light and dark themes, with the chosen theme remembered in the browser.
 - PostgreSQL query runner that returns real rows from the hosted database.
 - Answer validation that compares a learner's result with a server-side reference result.
 - Browser-based progress tracking, answer saving, personal notes, and progress import/export.
@@ -36,6 +38,7 @@ Learner's browser
 | Backend | Python, Flask, Gunicorn, SQLGlot, Flask-Limiter, Render | SQL parsing, execution, validation, request limits |
 | Database | PostgreSQL on Neon | Stores the Sedukopi practice tables |
 | Local progress | Browser `localStorage` | Saves completion status, SQL answers, and notes in the current browser |
+| Local preferences | Browser `localStorage` | Remembers the theme (`sedukopi-theme`) and the business-question language (`sedukopi-question-language`) |
 
 ## Dataset
 
@@ -65,6 +68,8 @@ The Neon seed workflow checks CSV headers and row counts and checks for orphaned
 3. **Answer validation:** execute the submitted query and the trusted reference query independently, then compare outputs according to the exercise policy.
 4. **Progress tools:** save answers and notes locally; export/import progress as JSON; reset local progress.
 5. **API safety controls:** accept one SELECT-style query, parse SQL with SQLGlot, run database sessions in read-only mode, verify the hosted database role, and enforce query/result/request limits and per-IP rate limits.
+6. **Dark mode:** a header toggle switches the whole interface theme; the choice is stored in `localStorage` under `sedukopi-theme` and applied before the first paint so the page does not flash.
+7. **Bilingual business questions:** the Business question panel has an English / Bahasa Indonesia selector that switches the exercise title, the question text, and the exercise list; the choice is stored under `sedukopi-question-language`. Indonesian wording lives in the `title_id` and `business_question_id` fields of `exercises.json`. Table names, column names, SQL keywords, and stored literal values stay untranslated so the wording still matches the database.
 
 ## Validation performed
 
@@ -76,7 +81,7 @@ The following functional checks were performed against the deployed application:
 - After a hard refresh, the browser still showed 1 completed exercise out of 47, confirming local progress persistence in the same browser profile.
 - The Render `/health` endpoint returned `status: ok`, `database: connected`, and database name `neondb` when opened directly.
 
-**Browser note:** a browser/client blocker prevented the frontend's `/health` fetch and produced `ERR_BLOCKED_BY_CLIENT`. The frontend was updated to continue checking `/api/exercises`; when exercises load successfully, it displays `Backend connected (health check unavailable)`. This indicator means the health-check request failed while the exercises API succeeded, not that the health endpoint itself was verified by the frontend.
+**Browser note:** a browser/client blocker prevented the frontend's `/health` fetch and produced `ERR_BLOCKED_BY_CLIENT`. The frontend therefore loads the bundled `exercises.json` first and only falls back to `/api/exercises` when that file is unavailable; if the exercise list loads but `/health` fails, the header shows `● Exercises ready · API unavailable`. This indicator means the health check failed while the exercise data is still usable, not that the health endpoint itself was verified by the frontend.
 
 These are basic functional checks, not a comprehensive security audit.
 
@@ -95,6 +100,8 @@ Never commit `.env`, passwords, connection strings, or source CSVs. Use a separa
 ## Limitations
 
 - There are no user accounts or cloud-synced progress. Progress is stored in `localStorage` for the current browser profile and may not follow the user to another device or browser.
+- The exercise list and both question languages load from the bundled `exercises.json`, so browsing works even while the Render API is asleep; running queries and validating answers still require the API.
+- The theme and question language are browser-local preferences, so they also do not sync across devices.
 - The health-check indicator can report that its check is unavailable if a browser extension blocks `/health`, even while the exercise API remains usable.
 - Functional checks do not replace ongoing dependency updates, monitoring, or a formal security review.
 

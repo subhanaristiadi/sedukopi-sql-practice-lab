@@ -15,6 +15,7 @@ Built and deployed an interactive PostgreSQL practice lab using the Sedukopi dat
 - Connected the API to Neon PostgreSQL and deployed it on Render.
 - Implemented SQL parsing and read-only query restrictions, database-role checks, query limits, and rate limiting.
 - Added local progress persistence plus JSON import/export.
+- Added a dark mode toggle and English / Bahasa Indonesia business questions, both remembered in the browser.
 - Tested successful query execution, rejection of incorrect answer output, rejection of a `DELETE` query, and progress persistence after refresh.
 
 ## Stack
